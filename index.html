@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Naseef P K | Cybersecurity Analyst</title>
+  <meta name="description" content="Security Operations Analyst specializing in Incident Response, Threat Hunting, and SIEM management. Protecting enterprise infrastructure with expertise in Cortex XDR, LogRhythm, and Proofpoint." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== CANVAS BACKGROUND ===== -->
+<canvas id="matrix-canvas"></canvas>
+
+<!-- ===== CURSOR ===== -->
+<div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">
+    <span class="logo-bracket">&lt;</span>
+    <span class="logo-name">Naseef</span>
+    <span class="logo-bracket">/&gt;</span>
+  </div>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+    <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+    <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+    <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+    <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+    <li><a href="#certifications" class="nav-link" data-section="certifications">Certs</a></li>
+    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+  </ul>
+  <div class="nav-status">
+    <span class="status-dot"></span>
+    <span class="status-text">Available for opportunities</span>
+  </div>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="tag-icon">🛡️</span>
+        <span>Security Operations Analyst</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-hi">Hi, I'm</span>
+        <br/>
+        <span class="title-name">Muhammed</span>
+        <br/>
+        <span class="title-name accent">Naseef P K</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span class="type-prefix">I specialize in&nbsp;</span>
+        <span class="type-text" id="typewriter"></span>
+        <span class="type-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        Protecting enterprise infrastructure at <strong>Lulu Group International</strong> — a major GCC retail conglomerate. Expert in Incident Response, Threat Hunting &amp; SIEM management.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">
+          <span>Get In Touch</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#projects" class="btn btn-ghost">View Projects</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/naseeeeef" target="_blank" class="social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/naseef-pk" target="_blank" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a href="mailto:pknaseef30@gmail.com" class="social-link" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-photo-wrap">
+        <div class="photo-ring ring-1"></div>
+        <div class="photo-ring ring-2"></div>
+        <div class="photo-ring ring-3"></div>
+        <div class="photo-container">
+          <img src="assets/profile.jpg" alt="Muhammed Naseef P K" class="hero-photo" id="hero-photo" />
+          <div class="photo-overlay"></div>
+        </div>
+        <div class="floating-badge badge-1">
+          <span class="badge-icon">🔒</span>
+          <div>
+            <div class="badge-title">SOC Analyst</div>
+            <div class="badge-sub">Lulu Group</div>
+          </div>
+        </div>
+        <div class="floating-badge badge-2">
+          <span class="badge-icon">⚡</span>
+          <div>
+            <div class="badge-title">Threat Hunter</div>
+            <div class="badge-sub">Active</div>
+          </div>
+        </div>
+        <div class="floating-badge badge-3">
+          <span class="badge-icon">🏆</span>
+          <div>
+            <div class="badge-title">IBM ICE CTF</div>
+            <div class="badge-sub">3rd Place 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">01. About</span>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-lead">Security Operations Analyst currently protecting the infrastructure of <span class="highlight">Lulu Group International</span>, a major GCC retail conglomerate.</p>
+        <p>Expertise in Incident Response, Threat Hunting, and SIEM management using <span class="highlight">Cortex XDR</span>, <span class="highlight">LogRhythm</span>, and <span class="highlight">Proofpoint</span>. I have a proven ability to handle high-volume security events in a fast-paced retail environment.</p>
+        <p>Completing my Master's in Cybersecurity and Ethical Hacking, with a background in Forensic Science — giving me a unique analytical perspective on digital threats.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <div class="stat-num" data-target="500">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Incidents Triaged</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="6">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="1">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Years in SOC</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-target="3">0</div>
+            <div class="stat-plus">rd</div>
+            <div class="stat-label">IBM CTF Place</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-details">
+        <div class="detail-card">
+          <div class="detail-icon">📍</div>
+          <div>
+            <div class="detail-label">Location</div>
+            <div class="detail-value">Kannur, Kerala, India</div>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">💼</div>
+          <div>
+            <div class="detail-label">Current Role</div>
+            <div class="detail-value">SOC Analyst – Mantle Solutions (Lulu Group)</div>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">🎓</div>
+          <div>
+            <div class="detail-label">Education</div>
+            <div class="detail-value">M.Sc Cybersecurity & Ethical Hacking</div>
+          </div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">📧</div>
+          <div>
+            <div class="detail-label">Email</div>
+            <div class="detail-value"><a href="mailto:pknaseef30@gmail.com">pknaseef30@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="section experience-section" id="experience">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">02. Experience</span>
+      <h2 class="section-title">Work History</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-meta">
+            <span class="timeline-badge current">Present</span>
+            <span class="timeline-period">Kochi, India</span>
+          </div>
+          <h3 class="timeline-role">Cyber Security Operations Analyst</h3>
+          <div class="timeline-company">
+            <span class="company-name">Mantle Solutions</span>
+            <span class="company-sub">· Lulu Group International</span>
+          </div>
+          <ul class="timeline-duties">
+            <li>Triaged and resolved security incidents using GLPI, ensuring SLA compliance and proper escalation</li>
+            <li>Correlated and analyzed security events in LogRhythm SIEM for threat detection and investigation</li>
+            <li>Investigated and contained endpoint threats using <span class="tech-pill">Cortex XDR</span></li>
+            <li>Detected phishing, domain impersonation, and data exposure using <span class="tech-pill">CloudSEK DRP</span></li>
+            <li>Investigated and blocked malicious emails using <span class="tech-pill">Proofpoint</span> and Microsoft O365</li>
+            <li>Monitored Fortinet and Forcepoint firewalls for anomalous network activity</li>
+            <li>Created incident and investigation reports with clear findings, impact analysis, and remediation recommendations</li>
+          </ul>
+          <div class="timeline-tools">
+            <span class="tool-tag">LogRhythm</span>
+            <span class="tool-tag">Cortex XDR</span>
+            <span class="tool-tag">Proofpoint</span>
+            <span class="tool-tag">CloudSEK</span>
+            <span class="tool-tag">GLPI</span>
+            <span class="tool-tag">Fortinet</span>
+            <span class="tool-tag">O365</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section projects-section" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">03. Projects</span>
+      <h2 class="section-title">Featured Work</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-glow"></div>
+        <div class="project-header">
+          <div class="project-icon">🔍</div>
+          <div class="project-links">
+            <a href="https://github.com/naseeeeef" target="_blank" class="proj-link" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-featured-tag">Featured Project</div>
+        <h3 class="project-title">Bulk IOC Hunter</h3>
+        <p class="project-subtitle">Threat Intelligence Automation Tool</p>
+        <p class="project-desc">A serverless web app for high-speed bulk IOC (IP/domain) analysis using the VirusTotal API v3. Features a regex-based engine to extract, sanitize, and deduplicate IOCs from raw text and file uploads.</p>
+        <ul class="project-features">
+          <li>Engineered a secure proxy with Cloudflare Workers and async frontend</li>
+          <li>Real-time results with rate-limit handling and exportable reports</li>
+          <li>Handles high-volume IOC analysis at enterprise scale</li>
+        </ul>
+        <div class="project-tech">
+          <span>JavaScript</span>
+          <span>Cloudflare Workers</span>
+          <span>VirusTotal API</span>
+          <span>HTML/CSS</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-glow"></div>
+        <div class="project-header">
+          <div class="project-icon">📊</div>
+          <div class="project-links">
+            <a href="https://github.com/naseeeeef" target="_blank" class="proj-link" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="project-featured-tag">Featured Project</div>
+        <h3 class="project-title">LogSentinel</h3>
+        <p class="project-subtitle">A Lightweight SIEM for Threat Detection</p>
+        <p class="project-desc">A Python-based SIEM using Machine Learning (Logistic Regression &amp; Random Forest) for intelligent threat detection. Detects anomalies from system logs and visualizes results using interactive dashboards.</p>
+        <ul class="project-features">
+          <li>ML-powered anomaly detection with high accuracy classification</li>
+          <li>Real-time log analysis and visualization dashboards</li>
+          <li>Enhanced threat detection efficiency via real-time analysis</li>
+        </ul>
+        <div class="project-tech">
+          <span>Python</span>
+          <span>Machine Learning</span>
+          <span>Scikit-learn</span>
+          <span>Data Visualization</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section skills-section" id="skills">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">04. Skills</span>
+      <h2 class="section-title">Technical Arsenal</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">🔍</span>
+          <h3>SIEM &amp; Monitoring</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>LogRhythm SIEM</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Security Monitoring &amp; Incident Triage</span>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">🛡️</span>
+          <h3>EDR / XDR</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Cortex XDR</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Trend Micro</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">📧</span>
+          <h3>Email Security</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Proofpoint</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Microsoft O365</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">🌐</span>
+          <h3>Threat Intelligence</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>CloudSEK DRP</span>
+              <span>88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>VirusTotal / IOC Analysis</span>
+              <span>92%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">⚙️</span>
+          <h3>Tools &amp; Platforms</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>GLPI (Case Management)</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Rubrik (Backup &amp; Recovery)</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon">💻</span>
+          <h3>Development</h3>
+        </div>
+        <div class="skill-items">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Python</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>JavaScript / Web Dev</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="tech-cloud reveal">
+      <h3 class="tech-cloud-title">All Technologies</h3>
+      <div class="tech-tags">
+        <span class="tech-tag-item">LogRhythm</span>
+        <span class="tech-tag-item">Cortex XDR</span>
+        <span class="tech-tag-item">Trend Micro</span>
+        <span class="tech-tag-item">Proofpoint</span>
+        <span class="tech-tag-item">Microsoft O365</span>
+        <span class="tech-tag-item">CloudSEK DRP</span>
+        <span class="tech-tag-item">GLPI</span>
+        <span class="tech-tag-item">Rubrik</span>
+        <span class="tech-tag-item">Fortinet</span>
+        <span class="tech-tag-item">Forcepoint</span>
+        <span class="tech-tag-item">Python</span>
+        <span class="tech-tag-item">JavaScript</span>
+        <span class="tech-tag-item">Cloudflare Workers</span>
+        <span class="tech-tag-item">VirusTotal API</span>
+        <span class="tech-tag-item">Machine Learning</span>
+        <span class="tech-tag-item">Scikit-learn</span>
+        <span class="tech-tag-item">Incident Response</span>
+        <span class="tech-tag-item">Threat Hunting</span>
+        <span class="tech-tag-item">SIEM Management</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="section education-section" id="education">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">05. Education</span>
+      <h2 class="section-title">Academic Background</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-year">2023 – 2025</div>
+        <div class="edu-icon">🎓</div>
+        <h3 class="edu-degree">Master's in Cybersecurity &amp; Ethical Hacking</h3>
+        <p class="edu-university">Yenepoya Deemed University</p>
+        <p class="edu-location">📍 Mangalore, India</p>
+        <div class="edu-badge">Post Graduate</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-year">2019 – 2022</div>
+        <div class="edu-icon">🔬</div>
+        <h3 class="edu-degree">Bachelor's in Forensic Science</h3>
+        <p class="edu-university">Adikavi Nannaya University</p>
+        <p class="edu-location">📍 Andhra Pradesh, India</p>
+        <div class="edu-badge">Under Graduate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section class="section certs-section" id="certifications">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">06. Certifications</span>
+      <h2 class="section-title">Credentials &amp; Achievements</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal">
+        <div class="cert-issuer-icon">🎯</div>
+        <h3>Introduction to Ethical Hacking</h3>
+        <p class="cert-issuer">Offenso Hacker Academy</p>
+        <div class="cert-badge">Certified</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-issuer-icon">🔵</div>
+        <h3>Ethical Hacker</h3>
+        <p class="cert-issuer">Cisco</p>
+        <div class="cert-badge">Certified</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-issuer-icon">🟢</div>
+        <h3>DevSecOps on-premises</h3>
+        <p class="cert-issuer">Infosys Springboard</p>
+        <div class="cert-badge">Certified</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-issuer-icon">☁️</div>
+        <h3>DevSecOps in GCP</h3>
+        <p class="cert-issuer">Infosys Springboard</p>
+        <div class="cert-badge">Certified</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-issuer-icon">🌩️</div>
+        <h3>DevSecOps in AWS</h3>
+        <p class="cert-issuer">Infosys Springboard</p>
+        <div class="cert-badge">Certified</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-issuer-icon">🛡️</div>
+        <h3>SOC Member</h3>
+        <p class="cert-issuer">LetsDefend</p>
+        <div class="cert-badge">Active</div>
+      </div>
+      <div class="cert-card reveal achievement-card">
+        <div class="cert-issuer-icon">🏆</div>
+        <h3>IBM ICE Dev CTF – 3rd Place</h3>
+        <p class="cert-issuer">IBM · 2025</p>
+        <div class="cert-badge achievement">Achievement</div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-issuer-icon">🧑‍💻</div>
+        <h3>Google Developer Student Club</h3>
+        <p class="cert-issuer">Workshop Participant</p>
+        <div class="cert-badge">Community</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">07. Contact</span>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="contact-lead">I'm always open to discussing cybersecurity opportunities, collaborations, or just talking about the latest threat landscapes. Let's connect!</p>
+        <div class="contact-links">
+          <a href="mailto:pknaseef30@gmail.com" class="contact-link-item">
+            <div class="contact-link-icon">📧</div>
+            <div>
+              <div class="contact-link-label">Email</div>
+              <div class="contact-link-value">pknaseef30@gmail.com</div>
+            </div>
+          </a>
+          <a href="tel:+919061316719" class="contact-link-item">
+            <div class="contact-link-icon">📱</div>
+            <div>
+              <div class="contact-link-label">Phone</div>
+              <div class="contact-link-value">+91 90613 16719</div>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/naseef-pk" target="_blank" class="contact-link-item">
+            <div class="contact-link-icon">💼</div>
+            <div>
+              <div class="contact-link-label">LinkedIn</div>
+              <div class="contact-link-value">linkedin.com/in/naseef-pk</div>
+            </div>
+          </a>
+          <a href="https://github.com/naseeeeef" target="_blank" class="contact-link-item">
+            <div class="contact-link-icon">🐙</div>
+            <div>
+              <div class="contact-link-label">GitHub</div>
+              <div class="contact-link-value">github.com/naseeeeef</div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Subject" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-btn">
+            <span>Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-name">Naseef</span>
+      <span class="logo-bracket">/&gt;</span>
+    </div>
+    <p class="footer-copy">Designed &amp; Built by <strong>Muhammed Naseef P K</strong> &copy; 2025</p>
+    <p class="footer-tagline">Security Operations Analyst · Threat Hunter · CTF Player</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
